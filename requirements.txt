@@ -1,0 +1,58 @@
+# -----------------------------------------------------------------
+# Core Deep Learning Framework (Choose one: PyTorch or TensorFlow)
+# -----------------------------------------------------------------
+
+# For PyTorch (Recommended for segmentation tasks)
+# Note: PyTorch 2.9.1 is compatible with torchvision 0.24.1
+torch==2.9.1
+torchvision==0.24.1
+
+# For TensorFlow
+# tensorflow==2.20.0
+
+
+# ---------------------------------------
+# Scientific Computing & Preprocessing
+# ---------------------------------------
+# Core numerical library
+# Pinned to < 2.3.0 to be compatible with opencv-python==4.12.0.88
+numpy==2.2.4
+
+# For PCA preprocessing and evaluation metrics
+scikit-learn==1.7.2
+
+
+# ---------------------------------------
+# Image Processing & I/O
+# ---------------------------------------
+# For general image loading, processing, and saving (.png, .gif)
+Pillow==12.0.0
+
+# For advanced image operations
+opencv-python==4.12.0.88
+
+# Specialized library for reading scientific .tif files
+tifffile==2025.10.16
+
+# For reading/writing a wide range of formats, including .gif
+imageio==2.37.2
+
+
+# ---------------------------------------
+# Configuration & Logging
+# ---------------------------------------
+# For parsing .yaml config files
+PyYAML==6.0.3
+
+
+# ---------------------------------------
+# Utilities & Notebook Environment
+# ---------------------------------------
+# For plotting images and loss curves
+matplotlib==3.10.7
+
+# For clean progress bars
+tqdm==4.67.1
+
+# For running code in notebooks (Jupyter, Colab, Kaggle)
+notebook==7.4.7

@@ -1,0 +1,457 @@
+2025-11-16 14:13:57,891 - root - INFO - Configuration loaded from configs/local_config.yaml
+2025-11-16 14:13:57,893 - root - INFO - Using device: cpu
+2025-11-16 14:18:00,387 - root - INFO - Configuration loaded from configs/local_config.yaml
+2025-11-16 14:18:00,388 - root - INFO - Using device: cpu
+2025-11-16 14:18:00,452 - root - INFO - Training data: 20 samples. Validation data: 20 samples.
+2025-11-16 14:18:03,812 - root - INFO - --- Starting training for 50 epochs ---
+2025-11-16 14:18:03,813 - root - INFO - 
+===== Epoch 1/50 =====
+2025-11-16 14:21:44,390 - root - INFO - Configuration loaded from configs/local_config.yaml
+2025-11-16 14:21:44,391 - root - INFO - Using device: cpu
+2025-11-16 14:21:44,393 - root - INFO - Training data: 20 samples. Validation data: 20 samples.
+2025-11-16 14:21:46,230 - root - INFO - --- Starting training for 50 epochs ---
+2025-11-16 14:21:46,230 - root - INFO - 
+===== Epoch 1/50 =====
+2025-11-16 14:25:14,199 - root - INFO - Configuration loaded from configs/local_config.yaml
+2025-11-16 14:25:14,201 - root - INFO - Using device: cpu
+2025-11-16 14:27:24,037 - root - INFO - Configuration loaded from configs/local_config.yaml
+2025-11-16 14:27:24,038 - root - INFO - Using device: cpu
+2025-11-16 14:27:24,039 - root - INFO - Training data: 20 samples. Validation data: 20 samples.
+2025-11-16 14:30:39,089 - root - INFO - Configuration loaded from configs/local_config.yaml
+2025-11-16 14:30:39,089 - root - INFO - Using device: cpu
+2025-11-16 14:30:39,090 - root - INFO - Training data: 20 samples. Validation data: 20 samples.
+2025-11-16 14:30:40,564 - root - INFO - --- Starting training for 50 epochs ---
+2025-11-16 14:30:40,564 - root - INFO - 
+===== Epoch 1/50 =====
+2025-11-16 09:27:18,788 - root - INFO - Configuration loaded from configs/cloud_config.yaml
+2025-11-16 09:27:18,841 - root - INFO - Using device: cuda
+2025-11-16 09:27:18,842 - root - INFO - Training data: 20 samples. Validation data: 20 samples.
+2025-11-16 09:27:22,965 - root - INFO - --- Starting training for 50 epochs ---
+2025-11-16 09:27:22,965 - root - INFO - 
+===== Epoch 1/50 =====
+2025-11-16 09:28:06,071 - root - INFO - Configuration loaded from configs/cloud_config.yaml
+2025-11-16 09:28:06,100 - root - INFO - Using device: cuda
+2025-11-16 09:28:06,101 - root - INFO - Training data: 20 samples. Validation data: 20 samples.
+2025-11-16 09:28:07,850 - root - INFO - --- Starting training for 50 epochs ---
+2025-11-16 09:28:07,850 - root - INFO - 
+===== Epoch 1/50 =====
+2025-11-16 09:30:09,225 - root - INFO - Configuration loaded from configs/cloud_config.yaml
+2025-11-16 09:30:09,258 - root - INFO - Using device: cuda
+2025-11-16 09:30:09,259 - root - INFO - Training data: 20 samples. Validation data: 20 samples.
+2025-11-16 09:30:10,911 - root - INFO - --- Starting training for 50 epochs ---
+2025-11-16 09:30:10,911 - root - INFO - 
+===== Epoch 1/50 =====
+2025-11-16 09:30:17,429 - root - INFO - Epoch 1 Summary:
+2025-11-16 09:30:17,429 - root - INFO -   Train Loss:   0.7127
+2025-11-16 09:30:17,429 - root - INFO -   Val Loss:     0.7791
+2025-11-16 09:30:17,429 - root - INFO -   Val Dice:     0.1622  <-- This is your main score
+2025-11-16 09:30:17,429 - root - INFO -   Val IoU:      0.0882
+2025-11-16 09:30:17,429 - root - INFO -   Val Accuracy: 0.0882  <-- This is the misleading score
+2025-11-16 09:30:17,804 - root - INFO - New best model saved to /content/blaze/outputs/checkpoints/pda_unet_best_dice.pth (Val Dice: 0.1622)
+2025-11-16 09:30:17,805 - root - INFO - 
+===== Epoch 2/50 =====
+2025-11-16 09:30:23,391 - root - INFO - Epoch 2 Summary:
+2025-11-16 09:30:23,391 - root - INFO -   Train Loss:   0.6262
+2025-11-16 09:30:23,391 - root - INFO -   Val Loss:     0.7577
+2025-11-16 09:30:23,391 - root - INFO -   Val Dice:     0.0000  <-- This is your main score
+2025-11-16 09:30:23,391 - root - INFO -   Val IoU:      0.0000
+2025-11-16 09:30:23,391 - root - INFO -   Val Accuracy: 0.9117  <-- This is the misleading score
+2025-11-16 09:30:23,564 - root - INFO - 
+===== Epoch 3/50 =====
+2025-11-16 09:30:29,028 - root - INFO - Epoch 3 Summary:
+2025-11-16 09:30:29,028 - root - INFO -   Train Loss:   0.5651
+2025-11-16 09:30:29,028 - root - INFO -   Val Loss:     0.7290
+2025-11-16 09:30:29,028 - root - INFO -   Val Dice:     0.0000  <-- This is your main score
+2025-11-16 09:30:29,028 - root - INFO -   Val IoU:      0.0000
+2025-11-16 09:30:29,028 - root - INFO -   Val Accuracy: 0.9118  <-- This is the misleading score
+2025-11-16 09:30:29,218 - root - INFO - 
+===== Epoch 4/50 =====
+2025-11-16 09:30:34,693 - root - INFO - Epoch 4 Summary:
+2025-11-16 09:30:34,694 - root - INFO -   Train Loss:   0.5262
+2025-11-16 09:30:34,694 - root - INFO -   Val Loss:     0.6893
+2025-11-16 09:30:34,694 - root - INFO -   Val Dice:     0.0000  <-- This is your main score
+2025-11-16 09:30:34,694 - root - INFO -   Val IoU:      0.0000
+2025-11-16 09:30:34,694 - root - INFO -   Val Accuracy: 0.9118  <-- This is the misleading score
+2025-11-16 09:30:34,977 - root - INFO - 
+===== Epoch 5/50 =====
+2025-11-16 09:30:40,501 - root - INFO - Epoch 5 Summary:
+2025-11-16 09:30:40,501 - root - INFO -   Train Loss:   0.5027
+2025-11-16 09:30:40,501 - root - INFO -   Val Loss:     0.6497
+2025-11-16 09:30:40,501 - root - INFO -   Val Dice:     0.0000  <-- This is your main score
+2025-11-16 09:30:40,502 - root - INFO -   Val IoU:      0.0000
+2025-11-16 09:30:40,502 - root - INFO -   Val Accuracy: 0.9118  <-- This is the misleading score
+2025-11-16 09:30:40,706 - root - INFO - 
+===== Epoch 6/50 =====
+2025-11-16 09:30:46,243 - root - INFO - Epoch 6 Summary:
+2025-11-16 09:30:46,244 - root - INFO -   Train Loss:   0.4859
+2025-11-16 09:30:46,244 - root - INFO -   Val Loss:     0.6232
+2025-11-16 09:30:46,244 - root - INFO -   Val Dice:     0.0000  <-- This is your main score
+2025-11-16 09:30:46,244 - root - INFO -   Val IoU:      0.0000
+2025-11-16 09:30:46,244 - root - INFO -   Val Accuracy: 0.9118  <-- This is the misleading score
+2025-11-16 09:30:46,429 - root - INFO - 
+===== Epoch 7/50 =====
+2025-11-16 09:30:52,076 - root - INFO - Epoch 7 Summary:
+2025-11-16 09:30:52,076 - root - INFO -   Train Loss:   0.4605
+2025-11-16 09:30:52,077 - root - INFO -   Val Loss:     0.6136
+2025-11-16 09:30:52,077 - root - INFO -   Val Dice:     0.0000  <-- This is your main score
+2025-11-16 09:30:52,077 - root - INFO -   Val IoU:      0.0000
+2025-11-16 09:30:52,077 - root - INFO -   Val Accuracy: 0.9118  <-- This is the misleading score
+2025-11-16 09:30:52,270 - root - INFO - 
+===== Epoch 8/50 =====
+2025-11-16 09:30:57,755 - root - INFO - Epoch 8 Summary:
+2025-11-16 09:30:57,755 - root - INFO -   Train Loss:   0.4430
+2025-11-16 09:30:57,755 - root - INFO -   Val Loss:     0.6117
+2025-11-16 09:30:57,755 - root - INFO -   Val Dice:     0.0000  <-- This is your main score
+2025-11-16 09:30:57,755 - root - INFO -   Val IoU:      0.0000
+2025-11-16 09:30:57,755 - root - INFO -   Val Accuracy: 0.9118  <-- This is the misleading score
+2025-11-16 09:30:57,936 - root - INFO - 
+===== Epoch 9/50 =====
+2025-11-16 09:31:03,647 - root - INFO - Epoch 9 Summary:
+2025-11-16 09:31:03,647 - root - INFO -   Train Loss:   0.4327
+2025-11-16 09:31:03,648 - root - INFO -   Val Loss:     0.6104
+2025-11-16 09:31:03,648 - root - INFO -   Val Dice:     0.0000  <-- This is your main score
+2025-11-16 09:31:03,648 - root - INFO -   Val IoU:      0.0000
+2025-11-16 09:31:03,648 - root - INFO -   Val Accuracy: 0.9117  <-- This is the misleading score
+2025-11-16 09:31:03,860 - root - INFO - 
+===== Epoch 10/50 =====
+2025-11-16 09:31:09,418 - root - INFO - Epoch 10 Summary:
+2025-11-16 09:31:09,418 - root - INFO -   Train Loss:   0.4280
+2025-11-16 09:31:09,418 - root - INFO -   Val Loss:     0.6163
+2025-11-16 09:31:09,418 - root - INFO -   Val Dice:     0.0000  <-- This is your main score
+2025-11-16 09:31:09,418 - root - INFO -   Val IoU:      0.0000
+2025-11-16 09:31:09,418 - root - INFO -   Val Accuracy: 0.9106  <-- This is the misleading score
+2025-11-16 09:31:09,593 - root - INFO - 
+===== Epoch 11/50 =====
+2025-11-16 09:31:15,197 - root - INFO - Epoch 11 Summary:
+2025-11-16 09:31:15,198 - root - INFO -   Train Loss:   0.4079
+2025-11-16 09:31:15,198 - root - INFO -   Val Loss:     0.6336
+2025-11-16 09:31:15,199 - root - INFO -   Val Dice:     0.0000  <-- This is your main score
+2025-11-16 09:31:15,199 - root - INFO -   Val IoU:      0.0000
+2025-11-16 09:31:15,199 - root - INFO -   Val Accuracy: 0.9103  <-- This is the misleading score
+2025-11-16 09:31:15,448 - root - INFO - 
+===== Epoch 12/50 =====
+2025-11-16 09:31:21,056 - root - INFO - Epoch 12 Summary:
+2025-11-16 09:31:21,057 - root - INFO -   Train Loss:   0.4004
+2025-11-16 09:31:21,057 - root - INFO -   Val Loss:     0.6464
+2025-11-16 09:31:21,057 - root - INFO -   Val Dice:     0.0000  <-- This is your main score
+2025-11-16 09:31:21,057 - root - INFO -   Val IoU:      0.0000
+2025-11-16 09:31:21,057 - root - INFO -   Val Accuracy: 0.9099  <-- This is the misleading score
+2025-11-16 09:31:21,236 - root - INFO - 
+===== Epoch 13/50 =====
+2025-11-16 09:31:26,877 - root - INFO - Epoch 13 Summary:
+2025-11-16 09:31:26,877 - root - INFO -   Train Loss:   0.3896
+2025-11-16 09:31:26,877 - root - INFO -   Val Loss:     0.6340
+2025-11-16 09:31:26,877 - root - INFO -   Val Dice:     0.0002  <-- This is your main score
+2025-11-16 09:31:26,877 - root - INFO -   Val IoU:      0.0001
+2025-11-16 09:31:26,877 - root - INFO -   Val Accuracy: 0.9070  <-- This is the misleading score
+2025-11-16 09:31:27,052 - root - INFO - 
+===== Epoch 14/50 =====
+2025-11-16 09:31:32,882 - root - INFO - Epoch 14 Summary:
+2025-11-16 09:31:32,882 - root - INFO -   Train Loss:   0.3710
+2025-11-16 09:31:32,882 - root - INFO -   Val Loss:     0.6446
+2025-11-16 09:31:32,882 - root - INFO -   Val Dice:     0.0006  <-- This is your main score
+2025-11-16 09:31:32,882 - root - INFO -   Val IoU:      0.0003
+2025-11-16 09:31:32,882 - root - INFO -   Val Accuracy: 0.9035  <-- This is the misleading score
+2025-11-16 09:31:33,070 - root - INFO - 
+===== Epoch 15/50 =====
+2025-11-16 09:31:38,716 - root - INFO - Epoch 15 Summary:
+2025-11-16 09:31:38,717 - root - INFO -   Train Loss:   0.3590
+2025-11-16 09:31:38,717 - root - INFO -   Val Loss:     0.6552
+2025-11-16 09:31:38,717 - root - INFO -   Val Dice:     0.0081  <-- This is your main score
+2025-11-16 09:31:38,717 - root - INFO -   Val IoU:      0.0041
+2025-11-16 09:31:38,717 - root - INFO -   Val Accuracy: 0.8640  <-- This is the misleading score
+2025-11-16 09:31:38,891 - root - INFO - 
+===== Epoch 16/50 =====
+2025-11-16 09:31:44,780 - root - INFO - Epoch 16 Summary:
+2025-11-16 09:31:44,781 - root - INFO -   Train Loss:   0.3496
+2025-11-16 09:31:44,781 - root - INFO -   Val Loss:     0.6334
+2025-11-16 09:31:44,781 - root - INFO -   Val Dice:     0.0005  <-- This is your main score
+2025-11-16 09:31:44,781 - root - INFO -   Val IoU:      0.0003
+2025-11-16 09:31:44,781 - root - INFO -   Val Accuracy: 0.9060  <-- This is the misleading score
+2025-11-16 09:31:44,964 - root - INFO - 
+===== Epoch 17/50 =====
+2025-11-16 09:31:50,637 - root - INFO - Epoch 17 Summary:
+2025-11-16 09:31:50,638 - root - INFO -   Train Loss:   0.3417
+2025-11-16 09:31:50,638 - root - INFO -   Val Loss:     0.6179
+2025-11-16 09:31:50,638 - root - INFO -   Val Dice:     0.1124  <-- This is your main score
+2025-11-16 09:31:50,638 - root - INFO -   Val IoU:      0.0596
+2025-11-16 09:31:50,638 - root - INFO -   Val Accuracy: 0.8812  <-- This is the misleading score
+2025-11-16 09:31:50,828 - root - INFO - 
+===== Epoch 18/50 =====
+2025-11-16 09:31:56,585 - root - INFO - Epoch 18 Summary:
+2025-11-16 09:31:56,586 - root - INFO -   Train Loss:   0.3284
+2025-11-16 09:31:56,586 - root - INFO -   Val Loss:     0.5784
+2025-11-16 09:31:56,586 - root - INFO -   Val Dice:     0.0521  <-- This is your main score
+2025-11-16 09:31:56,586 - root - INFO -   Val IoU:      0.0268
+2025-11-16 09:31:56,586 - root - INFO -   Val Accuracy: 0.9087  <-- This is the misleading score
+2025-11-16 09:31:56,843 - root - INFO - 
+===== Epoch 19/50 =====
+2025-11-16 09:32:02,745 - root - INFO - Epoch 19 Summary:
+2025-11-16 09:32:02,745 - root - INFO -   Train Loss:   0.3197
+2025-11-16 09:32:02,745 - root - INFO -   Val Loss:     0.5692
+2025-11-16 09:32:02,745 - root - INFO -   Val Dice:     0.0969  <-- This is your main score
+2025-11-16 09:32:02,745 - root - INFO -   Val IoU:      0.0510
+2025-11-16 09:32:02,745 - root - INFO -   Val Accuracy: 0.9083  <-- This is the misleading score
+2025-11-16 09:32:02,923 - root - INFO - 
+===== Epoch 20/50 =====
+2025-11-16 09:32:08,721 - root - INFO - Epoch 20 Summary:
+2025-11-16 09:32:08,721 - root - INFO -   Train Loss:   0.3128
+2025-11-16 09:32:08,721 - root - INFO -   Val Loss:     0.5376
+2025-11-16 09:32:08,721 - root - INFO -   Val Dice:     0.1702  <-- This is your main score
+2025-11-16 09:32:08,721 - root - INFO -   Val IoU:      0.0933
+2025-11-16 09:32:08,721 - root - INFO -   Val Accuracy: 0.9147  <-- This is the misleading score
+2025-11-16 09:32:09,222 - root - INFO - New best model saved to /content/blaze/outputs/checkpoints/pda_unet_best_dice.pth (Val Dice: 0.1702)
+2025-11-16 09:32:09,222 - root - INFO - 
+===== Epoch 21/50 =====
+2025-11-16 09:32:15,215 - root - INFO - Epoch 21 Summary:
+2025-11-16 09:32:15,216 - root - INFO -   Train Loss:   0.3040
+2025-11-16 09:32:15,216 - root - INFO -   Val Loss:     0.4458
+2025-11-16 09:32:15,216 - root - INFO -   Val Dice:     0.4106  <-- This is your main score
+2025-11-16 09:32:15,216 - root - INFO -   Val IoU:      0.2590
+2025-11-16 09:32:15,216 - root - INFO -   Val Accuracy: 0.9285  <-- This is the misleading score
+2025-11-16 09:32:15,548 - root - INFO - New best model saved to /content/blaze/outputs/checkpoints/pda_unet_best_dice.pth (Val Dice: 0.4106)
+2025-11-16 09:32:15,549 - root - INFO - 
+===== Epoch 22/50 =====
+2025-11-16 09:32:21,407 - root - INFO - Epoch 22 Summary:
+2025-11-16 09:32:21,408 - root - INFO -   Train Loss:   0.2942
+2025-11-16 09:32:21,408 - root - INFO -   Val Loss:     0.4829
+2025-11-16 09:32:21,408 - root - INFO -   Val Dice:     0.3331  <-- This is your main score
+2025-11-16 09:32:21,408 - root - INFO -   Val IoU:      0.2003
+2025-11-16 09:32:21,408 - root - INFO -   Val Accuracy: 0.9227  <-- This is the misleading score
+2025-11-16 09:32:21,665 - root - INFO - 
+===== Epoch 23/50 =====
+2025-11-16 09:32:27,603 - root - INFO - Epoch 23 Summary:
+2025-11-16 09:32:27,603 - root - INFO -   Train Loss:   0.2852
+2025-11-16 09:32:27,603 - root - INFO -   Val Loss:     0.3771
+2025-11-16 09:32:27,604 - root - INFO -   Val Dice:     0.5546  <-- This is your main score
+2025-11-16 09:32:27,604 - root - INFO -   Val IoU:      0.3842
+2025-11-16 09:32:27,604 - root - INFO -   Val Accuracy: 0.9410  <-- This is the misleading score
+2025-11-16 09:32:27,960 - root - INFO - New best model saved to /content/blaze/outputs/checkpoints/pda_unet_best_dice.pth (Val Dice: 0.5546)
+2025-11-16 09:32:27,960 - root - INFO - 
+===== Epoch 24/50 =====
+2025-11-16 09:32:33,817 - root - INFO - Epoch 24 Summary:
+2025-11-16 09:32:33,817 - root - INFO -   Train Loss:   0.2797
+2025-11-16 09:32:33,817 - root - INFO -   Val Loss:     0.4367
+2025-11-16 09:32:33,817 - root - INFO -   Val Dice:     0.5804  <-- This is your main score
+2025-11-16 09:32:33,817 - root - INFO -   Val IoU:      0.4095
+2025-11-16 09:32:33,817 - root - INFO -   Val Accuracy: 0.9275  <-- This is the misleading score
+2025-11-16 09:32:34,168 - root - INFO - New best model saved to /content/blaze/outputs/checkpoints/pda_unet_best_dice.pth (Val Dice: 0.5804)
+2025-11-16 09:32:34,168 - root - INFO - 
+===== Epoch 25/50 =====
+2025-11-16 09:32:40,159 - root - INFO - Epoch 25 Summary:
+2025-11-16 09:32:40,159 - root - INFO -   Train Loss:   0.2774
+2025-11-16 09:32:40,159 - root - INFO -   Val Loss:     0.3032
+2025-11-16 09:32:40,159 - root - INFO -   Val Dice:     0.6962  <-- This is your main score
+2025-11-16 09:32:40,159 - root - INFO -   Val IoU:      0.5345
+2025-11-16 09:32:40,159 - root - INFO -   Val Accuracy: 0.9498  <-- This is the misleading score
+2025-11-16 09:32:40,528 - root - INFO - New best model saved to /content/blaze/outputs/checkpoints/pda_unet_best_dice.pth (Val Dice: 0.6962)
+2025-11-16 09:32:40,528 - root - INFO - 
+===== Epoch 26/50 =====
+2025-11-16 09:32:46,366 - root - INFO - Epoch 26 Summary:
+2025-11-16 09:32:46,366 - root - INFO -   Train Loss:   0.2717
+2025-11-16 09:32:46,366 - root - INFO -   Val Loss:     0.3565
+2025-11-16 09:32:46,366 - root - INFO -   Val Dice:     0.5692  <-- This is your main score
+2025-11-16 09:32:46,366 - root - INFO -   Val IoU:      0.3995
+2025-11-16 09:32:46,366 - root - INFO -   Val Accuracy: 0.9438  <-- This is the misleading score
+2025-11-16 09:32:46,559 - root - INFO - 
+===== Epoch 27/50 =====
+2025-11-16 09:32:52,557 - root - INFO - Epoch 27 Summary:
+2025-11-16 09:32:52,558 - root - INFO -   Train Loss:   0.2729
+2025-11-16 09:32:52,558 - root - INFO -   Val Loss:     0.2772
+2025-11-16 09:32:52,558 - root - INFO -   Val Dice:     0.7514  <-- This is your main score
+2025-11-16 09:32:52,558 - root - INFO -   Val IoU:      0.6021
+2025-11-16 09:32:52,558 - root - INFO -   Val Accuracy: 0.9548  <-- This is the misleading score
+2025-11-16 09:32:52,911 - root - INFO - New best model saved to /content/blaze/outputs/checkpoints/pda_unet_best_dice.pth (Val Dice: 0.7514)
+2025-11-16 09:32:52,911 - root - INFO - 
+===== Epoch 28/50 =====
+2025-11-16 09:32:58,708 - root - INFO - Epoch 28 Summary:
+2025-11-16 09:32:58,708 - root - INFO -   Train Loss:   0.2628
+2025-11-16 09:32:58,709 - root - INFO -   Val Loss:     0.2832
+2025-11-16 09:32:58,709 - root - INFO -   Val Dice:     0.7138  <-- This is your main score
+2025-11-16 09:32:58,709 - root - INFO -   Val IoU:      0.5552
+2025-11-16 09:32:58,709 - root - INFO -   Val Accuracy: 0.9556  <-- This is the misleading score
+2025-11-16 09:32:58,884 - root - INFO - 
+===== Epoch 29/50 =====
+2025-11-16 09:33:04,922 - root - INFO - Epoch 29 Summary:
+2025-11-16 09:33:04,922 - root - INFO -   Train Loss:   0.2614
+2025-11-16 09:33:04,922 - root - INFO -   Val Loss:     0.2635
+2025-11-16 09:33:04,923 - root - INFO -   Val Dice:     0.7349  <-- This is your main score
+2025-11-16 09:33:04,923 - root - INFO -   Val IoU:      0.5811
+2025-11-16 09:33:04,923 - root - INFO -   Val Accuracy: 0.9573  <-- This is the misleading score
+2025-11-16 09:33:05,195 - root - INFO - 
+===== Epoch 30/50 =====
+2025-11-16 09:33:11,066 - root - INFO - Epoch 30 Summary:
+2025-11-16 09:33:11,066 - root - INFO -   Train Loss:   0.2524
+2025-11-16 09:33:11,066 - root - INFO -   Val Loss:     0.2616
+2025-11-16 09:33:11,066 - root - INFO -   Val Dice:     0.7399  <-- This is your main score
+2025-11-16 09:33:11,066 - root - INFO -   Val IoU:      0.5873
+2025-11-16 09:33:11,067 - root - INFO -   Val Accuracy: 0.9584  <-- This is the misleading score
+2025-11-16 09:33:11,265 - root - INFO - 
+===== Epoch 31/50 =====
+2025-11-16 09:33:17,076 - root - INFO - Epoch 31 Summary:
+2025-11-16 09:33:17,076 - root - INFO -   Train Loss:   0.2422
+2025-11-16 09:33:17,076 - root - INFO -   Val Loss:     0.2372
+2025-11-16 09:33:17,076 - root - INFO -   Val Dice:     0.7687  <-- This is your main score
+2025-11-16 09:33:17,076 - root - INFO -   Val IoU:      0.6244
+2025-11-16 09:33:17,077 - root - INFO -   Val Accuracy: 0.9609  <-- This is the misleading score
+2025-11-16 09:33:17,565 - root - INFO - New best model saved to /content/blaze/outputs/checkpoints/pda_unet_best_dice.pth (Val Dice: 0.7687)
+2025-11-16 09:33:17,565 - root - INFO - 
+===== Epoch 32/50 =====
+2025-11-16 09:33:23,576 - root - INFO - Epoch 32 Summary:
+2025-11-16 09:33:23,576 - root - INFO -   Train Loss:   0.2396
+2025-11-16 09:33:23,576 - root - INFO -   Val Loss:     0.2361
+2025-11-16 09:33:23,576 - root - INFO -   Val Dice:     0.7715  <-- This is your main score
+2025-11-16 09:33:23,577 - root - INFO -   Val IoU:      0.6281
+2025-11-16 09:33:23,577 - root - INFO -   Val Accuracy: 0.9609  <-- This is the misleading score
+2025-11-16 09:33:24,021 - root - INFO - New best model saved to /content/blaze/outputs/checkpoints/pda_unet_best_dice.pth (Val Dice: 0.7715)
+2025-11-16 09:33:24,021 - root - INFO - 
+===== Epoch 33/50 =====
+2025-11-16 09:33:29,846 - root - INFO - Epoch 33 Summary:
+2025-11-16 09:33:29,847 - root - INFO -   Train Loss:   0.2350
+2025-11-16 09:33:29,847 - root - INFO -   Val Loss:     0.2528
+2025-11-16 09:33:29,847 - root - INFO -   Val Dice:     0.7464  <-- This is your main score
+2025-11-16 09:33:29,847 - root - INFO -   Val IoU:      0.5955
+2025-11-16 09:33:29,847 - root - INFO -   Val Accuracy: 0.9571  <-- This is the misleading score
+2025-11-16 09:33:30,106 - root - INFO - 
+===== Epoch 34/50 =====
+2025-11-16 09:33:35,995 - root - INFO - Epoch 34 Summary:
+2025-11-16 09:33:35,995 - root - INFO -   Train Loss:   0.2361
+2025-11-16 09:33:35,995 - root - INFO -   Val Loss:     0.2245
+2025-11-16 09:33:35,995 - root - INFO -   Val Dice:     0.7649  <-- This is your main score
+2025-11-16 09:33:35,995 - root - INFO -   Val IoU:      0.6195
+2025-11-16 09:33:35,995 - root - INFO -   Val Accuracy: 0.9601  <-- This is the misleading score
+2025-11-16 09:33:36,174 - root - INFO - 
+===== Epoch 35/50 =====
+2025-11-16 09:33:41,965 - root - INFO - Epoch 35 Summary:
+2025-11-16 09:33:41,965 - root - INFO -   Train Loss:   0.2303
+2025-11-16 09:33:41,965 - root - INFO -   Val Loss:     0.2218
+2025-11-16 09:33:41,965 - root - INFO -   Val Dice:     0.7594  <-- This is your main score
+2025-11-16 09:33:41,965 - root - INFO -   Val IoU:      0.6123
+2025-11-16 09:33:41,965 - root - INFO -   Val Accuracy: 0.9617  <-- This is the misleading score
+2025-11-16 09:33:42,168 - root - INFO - 
+===== Epoch 36/50 =====
+2025-11-16 09:33:48,166 - root - INFO - Epoch 36 Summary:
+2025-11-16 09:33:48,166 - root - INFO -   Train Loss:   0.2231
+2025-11-16 09:33:48,166 - root - INFO -   Val Loss:     0.2205
+2025-11-16 09:33:48,166 - root - INFO -   Val Dice:     0.7704  <-- This is your main score
+2025-11-16 09:33:48,166 - root - INFO -   Val IoU:      0.6267
+2025-11-16 09:33:48,166 - root - INFO -   Val Accuracy: 0.9612  <-- This is the misleading score
+2025-11-16 09:33:48,340 - root - INFO - 
+===== Epoch 37/50 =====
+2025-11-16 09:33:54,195 - root - INFO - Epoch 37 Summary:
+2025-11-16 09:33:54,195 - root - INFO -   Train Loss:   0.2189
+2025-11-16 09:33:54,195 - root - INFO -   Val Loss:     0.2213
+2025-11-16 09:33:54,195 - root - INFO -   Val Dice:     0.7590  <-- This is your main score
+2025-11-16 09:33:54,196 - root - INFO -   Val IoU:      0.6118
+2025-11-16 09:33:54,196 - root - INFO -   Val Accuracy: 0.9619  <-- This is the misleading score
+2025-11-16 09:33:54,374 - root - INFO - 
+===== Epoch 38/50 =====
+2025-11-16 09:34:00,355 - root - INFO - Epoch 38 Summary:
+2025-11-16 09:34:00,355 - root - INFO -   Train Loss:   0.2158
+2025-11-16 09:34:00,355 - root - INFO -   Val Loss:     0.2162
+2025-11-16 09:34:00,355 - root - INFO -   Val Dice:     0.7792  <-- This is your main score
+2025-11-16 09:34:00,355 - root - INFO -   Val IoU:      0.6383
+2025-11-16 09:34:00,355 - root - INFO -   Val Accuracy: 0.9605  <-- This is the misleading score
+2025-11-16 09:34:00,698 - root - INFO - New best model saved to /content/blaze/outputs/checkpoints/pda_unet_best_dice.pth (Val Dice: 0.7792)
+2025-11-16 09:34:00,699 - root - INFO - 
+===== Epoch 39/50 =====
+2025-11-16 09:34:06,509 - root - INFO - Epoch 39 Summary:
+2025-11-16 09:34:06,509 - root - INFO -   Train Loss:   0.2082
+2025-11-16 09:34:06,509 - root - INFO -   Val Loss:     0.2248
+2025-11-16 09:34:06,509 - root - INFO -   Val Dice:     0.7713  <-- This is your main score
+2025-11-16 09:34:06,509 - root - INFO -   Val IoU:      0.6278
+2025-11-16 09:34:06,509 - root - INFO -   Val Accuracy: 0.9575  <-- This is the misleading score
+2025-11-16 09:34:06,690 - root - INFO - 
+===== Epoch 40/50 =====
+2025-11-16 09:34:12,689 - root - INFO - Epoch 40 Summary:
+2025-11-16 09:34:12,689 - root - INFO -   Train Loss:   0.2036
+2025-11-16 09:34:12,689 - root - INFO -   Val Loss:     0.2165
+2025-11-16 09:34:12,689 - root - INFO -   Val Dice:     0.7714  <-- This is your main score
+2025-11-16 09:34:12,689 - root - INFO -   Val IoU:      0.6279
+2025-11-16 09:34:12,689 - root - INFO -   Val Accuracy: 0.9578  <-- This is the misleading score
+2025-11-16 09:34:12,951 - root - INFO - 
+===== Epoch 41/50 =====
+2025-11-16 09:34:18,878 - root - INFO - Epoch 41 Summary:
+2025-11-16 09:34:18,879 - root - INFO -   Train Loss:   0.2029
+2025-11-16 09:34:18,879 - root - INFO -   Val Loss:     0.2139
+2025-11-16 09:34:18,879 - root - INFO -   Val Dice:     0.7761  <-- This is your main score
+2025-11-16 09:34:18,879 - root - INFO -   Val IoU:      0.6342
+2025-11-16 09:34:18,879 - root - INFO -   Val Accuracy: 0.9583  <-- This is the misleading score
+2025-11-16 09:34:19,065 - root - INFO - 
+===== Epoch 42/50 =====
+2025-11-16 09:34:24,879 - root - INFO - Epoch 42 Summary:
+2025-11-16 09:34:24,880 - root - INFO -   Train Loss:   0.2006
+2025-11-16 09:34:24,880 - root - INFO -   Val Loss:     0.2045
+2025-11-16 09:34:24,880 - root - INFO -   Val Dice:     0.7830  <-- This is your main score
+2025-11-16 09:34:24,880 - root - INFO -   Val IoU:      0.6435
+2025-11-16 09:34:24,880 - root - INFO -   Val Accuracy: 0.9596  <-- This is the misleading score
+2025-11-16 09:34:25,383 - root - INFO - New best model saved to /content/blaze/outputs/checkpoints/pda_unet_best_dice.pth (Val Dice: 0.7830)
+2025-11-16 09:34:25,384 - root - INFO - 
+===== Epoch 43/50 =====
+2025-11-16 09:34:31,387 - root - INFO - Epoch 43 Summary:
+2025-11-16 09:34:31,388 - root - INFO -   Train Loss:   0.1984
+2025-11-16 09:34:31,388 - root - INFO -   Val Loss:     0.1966
+2025-11-16 09:34:31,388 - root - INFO -   Val Dice:     0.7837  <-- This is your main score
+2025-11-16 09:34:31,388 - root - INFO -   Val IoU:      0.6444
+2025-11-16 09:34:31,388 - root - INFO -   Val Accuracy: 0.9627  <-- This is the misleading score
+2025-11-16 09:34:31,739 - root - INFO - New best model saved to /content/blaze/outputs/checkpoints/pda_unet_best_dice.pth (Val Dice: 0.7837)
+2025-11-16 09:34:31,739 - root - INFO - 
+===== Epoch 44/50 =====
+2025-11-16 09:34:37,568 - root - INFO - Epoch 44 Summary:
+2025-11-16 09:34:37,568 - root - INFO -   Train Loss:   0.1979
+2025-11-16 09:34:37,569 - root - INFO -   Val Loss:     0.1990
+2025-11-16 09:34:37,569 - root - INFO -   Val Dice:     0.7843  <-- This is your main score
+2025-11-16 09:34:37,569 - root - INFO -   Val IoU:      0.6453
+2025-11-16 09:34:37,569 - root - INFO -   Val Accuracy: 0.9620  <-- This is the misleading score
+2025-11-16 09:34:38,075 - root - INFO - New best model saved to /content/blaze/outputs/checkpoints/pda_unet_best_dice.pth (Val Dice: 0.7843)
+2025-11-16 09:34:38,075 - root - INFO - 
+===== Epoch 45/50 =====
+2025-11-16 09:34:43,972 - root - INFO - Epoch 45 Summary:
+2025-11-16 09:34:43,973 - root - INFO -   Train Loss:   0.1946
+2025-11-16 09:34:43,973 - root - INFO -   Val Loss:     0.2035
+2025-11-16 09:34:43,973 - root - INFO -   Val Dice:     0.7798  <-- This is your main score
+2025-11-16 09:34:43,973 - root - INFO -   Val IoU:      0.6391
+2025-11-16 09:34:43,973 - root - INFO -   Val Accuracy: 0.9612  <-- This is the misleading score
+2025-11-16 09:34:44,151 - root - INFO - 
+===== Epoch 46/50 =====
+2025-11-16 09:34:50,027 - root - INFO - Epoch 46 Summary:
+2025-11-16 09:34:50,027 - root - INFO -   Train Loss:   0.1908
+2025-11-16 09:34:50,027 - root - INFO -   Val Loss:     0.1979
+2025-11-16 09:34:50,027 - root - INFO -   Val Dice:     0.7884  <-- This is your main score
+2025-11-16 09:34:50,027 - root - INFO -   Val IoU:      0.6508
+2025-11-16 09:34:50,027 - root - INFO -   Val Accuracy: 0.9633  <-- This is the misleading score
+2025-11-16 09:34:50,367 - root - INFO - New best model saved to /content/blaze/outputs/checkpoints/pda_unet_best_dice.pth (Val Dice: 0.7884)
+2025-11-16 09:34:50,367 - root - INFO - 
+===== Epoch 47/50 =====
+2025-11-16 09:34:56,445 - root - INFO - Epoch 47 Summary:
+2025-11-16 09:34:56,445 - root - INFO -   Train Loss:   0.1878
+2025-11-16 09:34:56,445 - root - INFO -   Val Loss:     0.2050
+2025-11-16 09:34:56,445 - root - INFO -   Val Dice:     0.7718  <-- This is your main score
+2025-11-16 09:34:56,445 - root - INFO -   Val IoU:      0.6286
+2025-11-16 09:34:56,445 - root - INFO -   Val Accuracy: 0.9628  <-- This is the misleading score
+2025-11-16 09:34:56,622 - root - INFO - 
+===== Epoch 48/50 =====
+2025-11-16 09:35:02,446 - root - INFO - Epoch 48 Summary:
+2025-11-16 09:35:02,447 - root - INFO -   Train Loss:   0.1880
+2025-11-16 09:35:02,447 - root - INFO -   Val Loss:     0.2059
+2025-11-16 09:35:02,447 - root - INFO -   Val Dice:     0.7765  <-- This is your main score
+2025-11-16 09:35:02,447 - root - INFO -   Val IoU:      0.6347
+2025-11-16 09:35:02,447 - root - INFO -   Val Accuracy: 0.9637  <-- This is the misleading score
+2025-11-16 09:35:02,624 - root - INFO - 
+===== Epoch 49/50 =====
+2025-11-16 09:35:08,594 - root - INFO - Epoch 49 Summary:
+2025-11-16 09:35:08,594 - root - INFO -   Train Loss:   0.1883
+2025-11-16 09:35:08,594 - root - INFO -   Val Loss:     0.1880
+2025-11-16 09:35:08,594 - root - INFO -   Val Dice:     0.7914  <-- This is your main score
+2025-11-16 09:35:08,594 - root - INFO -   Val IoU:      0.6549
+2025-11-16 09:35:08,594 - root - INFO -   Val Accuracy: 0.9628  <-- This is the misleading score
+2025-11-16 09:35:08,937 - root - INFO - New best model saved to /content/blaze/outputs/checkpoints/pda_unet_best_dice.pth (Val Dice: 0.7914)
+2025-11-16 09:35:08,937 - root - INFO - 
+===== Epoch 50/50 =====
+2025-11-16 09:35:14,762 - root - INFO - Epoch 50 Summary:
+2025-11-16 09:35:14,762 - root - INFO -   Train Loss:   0.1862
+2025-11-16 09:35:14,763 - root - INFO -   Val Loss:     0.1887
+2025-11-16 09:35:14,763 - root - INFO -   Val Dice:     0.7901  <-- This is your main score
+2025-11-16 09:35:14,763 - root - INFO -   Val IoU:      0.6530
+2025-11-16 09:35:14,763 - root - INFO -   Val Accuracy: 0.9623  <-- This is the misleading score
+2025-11-16 09:35:14,966 - root - INFO - Training complete. Final metrics saved to /content/blaze/outputs/metrics/training_metrics.json

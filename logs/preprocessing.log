@@ -1,0 +1,102 @@
+2025-11-16 13:16:17,346 - root - INFO - Configuration loaded from configs/local_config.yaml
+2025-11-16 13:16:17,347 - root - INFO - --- Starting processing for 'train' split ---
+2025-11-16 13:16:17,348 - root - WARNING - No raw images found in C:/Users/sri Datta/prgramming/college/Major project/blaze/data/raw\DRIVE\train\images
+2025-11-16 13:16:17,348 - root - INFO - --- Starting processing for 'test' split ---
+2025-11-16 13:16:17,349 - root - WARNING - No raw images found in C:/Users/sri Datta/prgramming/college/Major project/blaze/data/raw\DRIVE\test\images
+2025-11-16 13:16:17,351 - root - INFO - Metadata saved to C:/Users/sri Datta/prgramming/college/Major project/blaze/data/processed\DRIVE_png\metadata.json
+2025-11-16 13:16:17,352 - root - INFO - Preprocessing complete.
+2025-11-16 13:43:06,159 - root - INFO - Configuration loaded from configs/local_config.yaml
+2025-11-16 13:43:06,160 - root - INFO - --- Starting processing for 'train' split ---
+2025-11-16 13:43:06,161 - root - WARNING - No raw images found in C:/Users/sri Datta/prgramming/college/Major project/blaze/data/raw\DRIVE\train\images
+2025-11-16 13:43:06,161 - root - INFO - --- Starting processing for 'test' split ---
+2025-11-16 13:43:06,162 - root - WARNING - No raw images found in C:/Users/sri Datta/prgramming/college/Major project/blaze/data/raw\DRIVE\test\images
+2025-11-16 13:43:06,162 - root - INFO - Metadata saved to C:/Users/sri Datta/prgramming/college/Major project/blaze/data/processed\DRIVE_png\metadata.json
+2025-11-16 13:43:06,162 - root - INFO - Preprocessing complete.
+2025-11-16 13:44:32,169 - root - INFO - Configuration loaded from configs/local_config.yaml
+2025-11-16 13:44:32,169 - root - INFO - --- Starting processing for 'train' split ---
+2025-11-16 13:44:32,170 - root - WARNING - No raw images found in C:/Users/sri Datta/prgramming/college/Major project/blaze/data/raw\DRIVE\train\images
+2025-11-16 13:44:32,171 - root - INFO - --- Starting processing for 'test' split ---
+2025-11-16 13:44:32,171 - root - WARNING - No raw images found in C:/Users/sri Datta/prgramming/college/Major project/blaze/data/raw\DRIVE\test\images
+2025-11-16 13:44:32,173 - root - INFO - Metadata saved to C:/Users/sri Datta/prgramming/college/Major project/blaze/data/processed\DRIVE_png\metadata.json
+2025-11-16 13:44:32,173 - root - INFO - Preprocessing complete.
+2025-11-16 13:54:41,791 - root - INFO - Configuration loaded from configs/local_config.yaml
+2025-11-16 13:54:41,792 - root - INFO - --- Starting processing for 'training' split ---
+2025-11-16 13:54:41,793 - root - WARNING - No raw images found in C:/Users/sri Datta/prgramming/college/Major project/blaze/data/raw\DRIVE\training\images
+2025-11-16 13:54:41,793 - root - INFO - --- Starting processing for 'test' split ---
+2025-11-16 13:54:41,793 - root - WARNING - No raw images found in C:/Users/sri Datta/prgramming/college/Major project/blaze/data/raw\DRIVE\test\images
+2025-11-16 13:54:41,794 - root - INFO - Metadata saved to C:/Users/sri Datta/prgramming/college/Major project/blaze/data/processed\DRIVE_png\metadata.json
+2025-11-16 13:54:41,795 - root - INFO - Preprocessing complete.
+2025-11-16 13:57:32,184 - root - INFO - Configuration loaded from configs/local_config.yaml
+2025-11-16 13:57:32,184 - root - INFO - --- Starting processing for 'training' split ---
+2025-11-16 13:57:32,185 - root - WARNING - No raw images found in C:\Users\sri Datta\prgramming\college\Major project\blaze\data\raw\DRIVE\training\images
+2025-11-16 13:57:32,186 - root - INFO - --- Starting processing for 'test' split ---
+2025-11-16 13:57:32,186 - root - WARNING - No raw images found in C:\Users\sri Datta\prgramming\college\Major project\blaze\data\raw\DRIVE\test\images
+2025-11-16 13:57:32,187 - root - INFO - Metadata saved to C:\Users\sri Datta\prgramming\college\Major project\blaze\data\processed\DRIVE_png\metadata.json
+2025-11-16 13:57:32,187 - root - INFO - Preprocessing complete.
+2025-11-16 14:01:35,789 - root - INFO - Configuration loaded from configs/local_config.yaml
+2025-11-16 14:01:35,789 - root - INFO - --- Starting processing for 'training' split ---
+2025-11-16 14:01:35,789 - root - INFO - Scanning for raw images in C:\Users\sri Datta\prgramming\college\Major project\blaze\data\raw\DRIVE\training\images...
+2025-11-16 14:01:35,790 - root - WARNING - No raw images found in C:\Users\sri Datta\prgramming\college\Major project\blaze\data\raw\DRIVE\training\images
+2025-11-16 14:01:35,790 - root - INFO - --- Starting processing for 'test' split ---
+2025-11-16 14:01:35,790 - root - INFO - Scanning for raw images in C:\Users\sri Datta\prgramming\college\Major project\blaze\data\raw\DRIVE\test\images...
+2025-11-16 14:01:35,791 - root - WARNING - No raw images found in C:\Users\sri Datta\prgramming\college\Major project\blaze\data\raw\DRIVE\test\images
+2025-11-16 14:01:35,791 - root - INFO - Metadata saved to C:\Users\sri Datta\prgramming\college\Major project\blaze\data\processed\DRIVE_png\metadata.json
+2025-11-16 14:01:35,791 - root - INFO - Preprocessing complete.
+2025-11-16 14:02:42,578 - root - INFO - Configuration loaded from configs/local_config.yaml
+2025-11-16 14:02:42,580 - root - INFO - --- Starting processing for 'training' split ---
+2025-11-16 14:02:42,583 - root - INFO - Scanning for raw images in data/raw\DRIVE\training\images...
+2025-11-16 14:02:45,090 - root - INFO - --- Finished processing for 'training' split ---
+2025-11-16 14:02:45,093 - root - INFO - --- Starting processing for 'test' split ---
+2025-11-16 14:02:45,093 - root - INFO - Scanning for raw images in data/raw\DRIVE\test\images...
+2025-11-16 14:02:45,221 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\01_manual1.gif
+2025-11-16 14:02:45,355 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\02_manual1.gif
+2025-11-16 14:02:45,459 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\03_manual1.gif
+2025-11-16 14:02:45,544 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\04_manual1.gif
+2025-11-16 14:02:45,673 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\05_manual1.gif
+2025-11-16 14:02:45,766 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\06_manual1.gif
+2025-11-16 14:02:45,864 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\07_manual1.gif
+2025-11-16 14:02:45,976 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\08_manual1.gif
+2025-11-16 14:02:46,097 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\09_manual1.gif
+2025-11-16 14:02:46,198 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\10_manual1.gif
+2025-11-16 14:02:46,272 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\11_manual1.gif
+2025-11-16 14:02:46,360 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\12_manual1.gif
+2025-11-16 14:02:46,471 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\13_manual1.gif
+2025-11-16 14:02:46,571 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\14_manual1.gif
+2025-11-16 14:02:46,677 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\15_manual1.gif
+2025-11-16 14:02:46,777 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\16_manual1.gif
+2025-11-16 14:02:46,912 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\17_manual1.gif
+2025-11-16 14:02:47,065 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\18_manual1.gif
+2025-11-16 14:02:47,183 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\19_manual1.gif
+2025-11-16 14:02:47,237 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\20_manual1.gif
+2025-11-16 14:02:47,243 - root - INFO - --- Finished processing for 'test' split ---
+2025-11-16 14:02:47,246 - root - INFO - Metadata saved to data/processed\DRIVE_png\metadata.json
+2025-11-16 14:02:47,246 - root - INFO - Preprocessing complete.
+2025-11-16 14:11:33,269 - root - INFO - Configuration loaded from configs/local_config.yaml
+2025-11-16 14:11:33,270 - root - INFO - --- Starting processing for 'training' split ---
+2025-11-16 14:11:33,270 - root - INFO - Scanning for raw images in data/raw\DRIVE\training\images...
+2025-11-16 14:11:35,083 - root - INFO - --- Finished processing for 'training' split ---
+2025-11-16 14:11:35,089 - root - INFO - --- Starting processing for 'test' split ---
+2025-11-16 14:11:35,091 - root - INFO - Scanning for raw images in data/raw\DRIVE\test\images...
+2025-11-16 14:11:35,216 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\01_manual1.gif
+2025-11-16 14:11:35,324 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\02_manual1.gif
+2025-11-16 14:11:35,431 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\03_manual1.gif
+2025-11-16 14:11:35,549 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\04_manual1.gif
+2025-11-16 14:11:35,808 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\05_manual1.gif
+2025-11-16 14:11:35,995 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\06_manual1.gif
+2025-11-16 14:11:36,087 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\07_manual1.gif
+2025-11-16 14:11:36,162 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\08_manual1.gif
+2025-11-16 14:11:36,259 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\09_manual1.gif
+2025-11-16 14:11:36,360 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\10_manual1.gif
+2025-11-16 14:11:36,459 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\11_manual1.gif
+2025-11-16 14:11:36,568 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\12_manual1.gif
+2025-11-16 14:11:36,689 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\13_manual1.gif
+2025-11-16 14:11:36,802 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\14_manual1.gif
+2025-11-16 14:11:36,909 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\15_manual1.gif
+2025-11-16 14:11:37,045 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\16_manual1.gif
+2025-11-16 14:11:37,127 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\17_manual1.gif
+2025-11-16 14:11:37,217 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\18_manual1.gif
+2025-11-16 14:11:37,294 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\19_manual1.gif
+2025-11-16 14:11:37,366 - root - WARNING - Mask file not found, skipping: data/raw\DRIVE\test\2nd_manual\20_manual1.gif
+2025-11-16 14:11:37,376 - root - INFO - --- Finished processing for 'test' split ---
+2025-11-16 14:11:37,379 - root - INFO - Metadata saved to data/processed\DRIVE_png\metadata.json
+2025-11-16 14:11:37,379 - root - INFO - Preprocessing complete.

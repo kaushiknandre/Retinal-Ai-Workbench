@@ -1,0 +1,12 @@
+# Environment: local
+env: local
+
+# Set paths to the root of your data folders
+data:
+  raw_root: "data/raw"
+  processed_root: "data/processed"
+
+# Adjust batch size based on your CPU VRAM
+training:
+  batch_size: 2
+  num_workers: 0

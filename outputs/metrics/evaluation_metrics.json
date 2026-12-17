@@ -1,0 +1,7 @@
+{
+    "model_checkpoint": "/content/blaze/outputs/checkpoints/pda_unet_best_dice.pth",
+    "test_loss": 0.1879512369632721,
+    "test_dice": 0.7914121747016907,
+    "test_iou": 0.6548696756362915,
+    "test_accuracy": 0.9628413120905558
+}

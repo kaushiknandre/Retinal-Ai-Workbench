@@ -1,0 +1,25 @@
+env: cloud
+
+# --- 1. Data Paths (Using fast Colab local storage) ---
+data:
+  raw_root: "/content/blaze/data/raw"
+  processed_root: "/content/blaze/data/processed"
+
+# --- 2. Output Paths (Using fast Colab local storage) ---
+log_dir: "/content/blaze/logs"
+outputs:
+  checkpoint_dir: "/content/blaze/outputs/checkpoints"
+  metrics_dir: "/content/blaze/outputs/metrics"
+  inference_dir: "/content/blaze/outputs/inference_results"
+
+# --- 3. Model Parameters ---
+model:
+  in_channels: 1
+  out_channels: 1
+
+# --- 4. Training Hyperparameters ---
+training:
+  learning_rate: 0.001
+  epochs: 50
+  batch_size: 8  # A good starting size for the T4 GPU
+  num_workers: 2    # The recommended number for Colab

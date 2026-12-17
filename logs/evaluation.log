@@ -1,0 +1,11 @@
+2025-11-16 09:45:57,539 - root - INFO - Configuration loaded from /content/blaze/configs/cloud_config.yaml
+2025-11-16 09:45:57,539 - root - INFO - Loading checkpoint from /content/blaze/outputs/checkpoints/pda_unet_best_dice.pth
+2025-11-16 09:45:57,561 - root - INFO - Using device: cuda
+2025-11-16 09:45:57,561 - root - INFO - Test data: 20 samples.
+2025-11-16 09:45:57,996 - root - INFO - Model checkpoint loaded successfully.
+2025-11-16 09:46:00,664 - root - INFO - --- Evaluation Complete ---
+2025-11-16 09:46:00,665 - root - INFO -   Final Test Loss:     0.1880
+2025-11-16 09:46:00,665 - root - INFO -   Final Test Dice:     0.7914  <-- Main score
+2025-11-16 09:46:00,665 - root - INFO -   Final Test IoU:      0.6549
+2025-11-16 09:46:00,665 - root - INFO -   Final Test Accuracy: 0.9628  <-- Your metric
+2025-11-16 09:46:00,665 - root - INFO - Evaluation metrics saved to /content/blaze/outputs/metrics/evaluation_metrics.json
